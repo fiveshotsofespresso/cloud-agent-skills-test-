@@ -1,0 +1,14 @@
+{
+  "name": "cloud-agent-skills-test",
+  "version": "1.0.0",
+  "description": "Test repo for verifying cloud agents use workspace skills",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
