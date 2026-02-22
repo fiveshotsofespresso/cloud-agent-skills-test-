@@ -6,5 +6,9 @@ if (!raw) {
   process.exit(1);
 }
 
-const config = parseUserConfig(raw);
-console.log("Loaded config:", config);
+const result = parseUserConfig(raw);
+if (!result.success) {
+  console.error(`Config error [${result.error.code}]: ${result.error.message}`);
+  process.exit(1);
+}
+console.log("Loaded config:", result.value);
