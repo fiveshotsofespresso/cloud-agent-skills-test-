@@ -1,0 +1,6 @@
+{
+  "name": "random-data",
+  "version": "1.0.0",
+  "items": [42, 17, 93, 58, 26],
+  "active": true
+}
