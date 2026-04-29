@@ -1,3 +1,8 @@
+---
+title: Changelog on Commit
+description: Ensures every git commit includes a CHANGELOG.md update using the Keep a Changelog format.
+---
+
 # Changelog on Commit
 
 Every commit in this project MUST include an update to `CHANGELOG.md` at the repo root.
